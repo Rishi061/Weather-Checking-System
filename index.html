@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stunning Weather App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="weather-container">
+        
+        <div class="search-bar">
+            <input type="text" id="cityInput" placeholder="Enter city name...">
+            <button id="searchBtn">
+                <i class="fas fa-search"></i>
+            </button>
+        </div>
+
+        <div id="weatherDisplay" class="weather-display hidden">
+            <h2 id="cityName" class="city-name">City Name</h2>
+            <p id="weatherDescription" class="weather-description">Description</p>
+            
+            <div class="weather-icon">
+                <i id="weatherIcon" class="fas fa-cloud-sun"></i>
+            </div>
+
+            <h1 id="temperature" class="temperature">25°C</h1>
+
+            <div class="weather-details">
+                <div class="detail-item">
+                    <i class="fas fa-wind"></i>
+                    <div>
+                        <p class="detail-title">Wind Speed</p>
+                        <p id="windSpeed">15 km/h</p>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-tint"></i>
+                    <div>
+                        <p class="detail-title">Humidity</p>
+                        <p id="humidity">75%</p>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-eye"></i>
+                    <div>
+                        <p class="detail-title">Visibility</p>
+                        <p id="visibility">10 km</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div id="message" class="message-display">
+            <h2 class="message-title">Welcome!</h2>
+            <p class="message-text">Enter a city to get the forecast.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
